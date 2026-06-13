@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "624876827985",
+    "project_id": "ccsa-app-a92b6",
+    "storage_bucket": "ccsa-app-a92b6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:624876827985:android:e3d9d4536000ef9baf4f70",
+        "android_client_info": {
+          "package_name": "com.dev.Zer01.ccsa_admin_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGiZZSuJErd6cQBlVd5VqwBxu1o1OXRSk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:624876827985:android:e9d5b05f15d75957af4f70",
+        "android_client_info": {
+          "package_name": "com.dev.zer01.ccsa_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGiZZSuJErd6cQBlVd5VqwBxu1o1OXRSk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
