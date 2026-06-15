@@ -6,6 +6,7 @@ import 'subject_screen.dart';
 import 'teacher_list_screen.dart';
 import 'student_list_screen.dart';
 import 'admin_timetable_screen.dart';
+import 'create_notes_screen.dart';
 
 class DashboardScreen extends StatelessWidget {
   const DashboardScreen({super.key});
@@ -80,6 +81,13 @@ class DashboardScreen extends StatelessWidget {
                 icon: Icons.book,
                 color: Colors.purple,
                 screen: const SubjectScreen(),
+              ),
+              _dashboardCard(
+                context,
+                title: "Study Materials",
+                icon: Icons.upload_file,
+                color: Colors.teal,
+                screen: const CreateNotesScreen(),
               ),
             ],
           ),
